@@ -33,4 +33,4 @@ Never invent or inflate a fact, number, title, publication or story. Mark gaps a
 - For the portfolio, lead with the two or three projects that best support the application, and make sure links and demos work.
 
 ## Before sending
-Use `fresh-reader` as a professor on the admissions committee. Check word limits, names, dates and consistency across documents. Tell the user what they must disclose about AI help. The user reads every line and submits it themselves.
+Use `fresh-reader` as a professor on the admissions committee. Check names, dates and consistency across documents. Count the words, and stay just under each limit. Work out credit and grade conversions step by step, and show the working. Tell the user what they must disclose about AI help. The user reads every line and submits it themselves.

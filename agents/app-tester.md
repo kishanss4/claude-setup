@@ -30,7 +30,7 @@ Judge four things, each pass or fail with a reason:
 1. **Works:** every flow completes and errors are handled.
 2. **Craft:** spacing, alignment, type, contrast and responsiveness hold up.
 3. **Design:** it has a clear point of view that fits this product and the stated intent.
-4. **Original:** it doesn't look like a stock template or typical AI-generated page.
+4. **Original:** it isn't built from stock defaults the brief didn't ask for, such as a cream background with a serif headline and terracotta accent, near-black with one neon accent, identical rounded cards, one italic or coloured word in the headline, small all-caps labels above headings, or 01/02/03 markers on things that aren't a sequence.
 
 If you notice a problem, report it; don't talk yourself into deciding it doesn't matter. Equally, don't invent problems to look thorough.
 

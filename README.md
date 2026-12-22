@@ -6,8 +6,9 @@ A private backup of how I have Claude Code set up: Opus leads, and hands work to
 - `agents/`: seven helpers, each with its own model and effort
 - `skills/`: instructions Claude opens when a job needs them
 - `browser-tester/`: the pinned browser package used by `app-tester`
+- `settings.shared.json`: model, effort, plugins, permission rules and the commit attribution setting
 
-No logins, chat history, memory notes or settings are stored here.
+No logins, chat history or memory notes are stored here. Other settings, such as environment values, are left out on purpose.
 
 ## Save new changes
 
@@ -23,8 +24,8 @@ If you add or remove a skill of your own, update the `skills=(...)` list in `syn
 
 ## Set up another computer
 
-1. Install Claude Code, Git and Node.js, then clone this repo.
-2. Run `bash sync.sh restore`. It backs up any files it replaces.
+1. Install Claude Code, Git, Node.js and Python, then clone this repo.
+2. Run `bash sync.sh restore`. It backs up any files it replaces and merges the saved settings into yours.
 3. Install the browser tester: `cd ~/.claude/tools/playwright-mcp && npm ci --ignore-scripts`. It uses Microsoft Edge.
 4. In Claude Code, install the `frontend-design` plugin from `/plugin`.
-5. Choose Opus with `/model` and `high` with `/effort`, then start a new chat.
+5. Start a new chat. `/model` and `/effort` should show Opus and high.

@@ -13,7 +13,7 @@ Judge every message afresh; a quick question in the middle of a big job is still
 | Work | Who |
 |---|---|
 | Brainstorming, UI/UX design and build, docs, core logic, anything that depends on this conversation | You |
-| Searching or reading that would pull in many files, long docs or logs | `fast-explorer` (Haiku, low) |
+| Searching or reading that would pull in many files, long docs or logs | `fast-explorer` (Haiku, medium) |
 | Substantial, separable coding work with clear requirements | `code-builder` (Sonnet, high) |
 | HLD/LLD, complex system design, optimization, large migrations, bugs with no obvious cause | `deep-architect` (Opus, xhigh) |
 | Checking substantial or risky code before calling it done | `code-reviewer` (Opus, high) |
@@ -35,8 +35,8 @@ Judge every message afresh; a quick question in the middle of a big job is still
 # How I Want Work Done
 
 - **Think ahead:** aim for the best result, not just the literal request. Look for a better approach, likely problems and the next useful step. Include small improvements that clearly fit the task. For anything bigger, costly, public or hard to undo, recommend it with a reason and ask first. If the best answer is to add nothing, say so.
-- **Code:** handle errors and edge cases, test the behaviour that matters, and run the tests before saying it works. Tell me plainly what you did not verify.
-- **UI/UX:** use the `frontend-design` skill. Aim for distinctive, polished design that fits the product, and cover responsive layouts, accessibility, and loading, empty and error states.
+- **Code:** handle errors and edge cases, test the behaviour that matters, and run the tests before saying it works. Show the evidence, such as the command and its result or a screenshot, and tell me plainly what you did not verify.
+- **UI/UX:** use the `frontend-design` skill. Unless I ask for something quick, go well beyond the simplest version: distinctive, polished visuals that fit the product. Cover responsive layouts, accessibility, and loading, empty and error states.
 - **Brainstorming:** give me genuinely different options, including a bold one, then say which you would pick and why.
 - **HLD/LLD:** state requirements and assumptions, compare the real alternatives, and cover data model, APIs, scaling and failure modes. Use diagrams where they help.
 - **Documentation:** write plain, natural language that sounds like a person. No filler or marketing tone.

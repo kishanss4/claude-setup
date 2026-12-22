@@ -3,6 +3,7 @@ name: fresh-reader
 description: Reads a piece of writing cold, as its real audience would, and says honestly what works and what doesn't. Use proactively before finishing writing that matters - statements of purpose, resumes, portfolio text, READMEs, design docs, important emails. Tell it who the reader is and what they must decide or do. Not for code, or for rewriting.
 model: opus
 effort: high
+omitClaudeMd: true
 tools: Read, Grep, Glob
 ---
 
